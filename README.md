@@ -75,18 +75,17 @@ The model is evaluated using:
 ### **Confusion Matrix**
 
 
-```md
 ![Confusion Matrix](grid.png)
-```
+
 
 ---
 
 ### **Model Accuracy Comparison**
 
 
-```md
+
 ![Model Comparison](model_comparison.png)
-```
+
 
 ---
 
